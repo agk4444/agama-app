@@ -1,7 +1,8 @@
-# Kirana Agama — Ask the Book
+# Agama — Ask the Books
 
-Front end for the *Kirana Agama* (Kiranāgama) RAG, served from
-`https://kirana.socialnews.xyz` on the Plesk box.
+Front end for the Śaiva Āgamas RAG, served from
+`https://agama.socialnews.xyz` on the Plesk box. The first book live is
+the *Kirana Agama* (Kiranāgama); more Āgamas can be added the same way.
 
 ## What it does
 
@@ -39,14 +40,14 @@ eligibility all correct; the internet question correctly refused.
 - `data/.htaccess` — blocks web access to the rate-limit store
 - `import_kirana_to_box.py` — loads the index into MariaDB (box step 1)
 - `favicon.ico`, `favicon-32x32.png`, `favicon-512.png`, `apple-touch-icon.png`
-  — cream कि (first syllable of Kirana) on burnt saffron, drawn with PIL +
+  — cream आ (first syllable of Āgama) on burnt saffron, drawn with PIL +
   Noto Sans Devanagari; same tile style as the Vemana వే favicon, distinct
   mark and colour
 
 ## Deploy
 
-Plesk subdomain `kirana.socialnews.xyz`, doc root
-`/var/www/vhosts/socialnews.xyz/kirana.socialnews.xyz/`; upload these files,
+Plesk subdomain `agama.socialnews.xyz`, doc root
+`/var/www/vhosts/socialnews.xyz/agama.socialnews.xyz/`; upload these files,
 then `php -l ask.php`. New subdomains inherit mod_pagespeed — if the page
 comes back blank (HTTP 200, empty body), add `ModPagespeed off` in Additional
 Apache directives (same fix as sanatana.socialnews.xyz, Nov 18).

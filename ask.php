@@ -287,8 +287,8 @@ for ($attempt = 0; $attempt < 2; $attempt++) {
         array(
             'Authorization: Bearer ' . $openrouter_key,
             'Content-Type: application/json',
-            'HTTP-Referer: https://kirana.socialnews.xyz',
-            'X-Title: Kirana Agama RAG',
+            'HTTP-Referer: https://agama.socialnews.xyz',
+            'X-Title: Agama RAG',
         ),
         120
     );
