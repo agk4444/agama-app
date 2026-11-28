@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kirana Agama — Ask the Book</title>
+<meta name="description" content="Ask questions about the Kirana Agama, one of the 28 root Śaiva Āgamas, in Dr. S. P. Sabharathnam's English translation (2006). Answers drawn from the book's own pages, with part and page numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <img class="logo" src="favicon-512.png" alt="Ki — Kirana Agama" width="72" height="72">
+    <p class="eyebrow">Śaiva Siddhānta &middot; One of the 28 root Āgamas &middot; English translation, 2006</p>
+    <h1>Kirana Agama</h1>
+    <p class="rule" aria-hidden="true"><span></span></p>
+    <p class="subtitle">Kiranāgama, translated by Dr. S. P. Sabharathnam (Himalayan Academy, 2006).<br>Ask the book a question — the answer comes from its own pages, with part and page numbers.</p>
+  </header>
+
+  <main>
+    <form id="ask-form" autocomplete="off">
+      <label for="question">Your question</label>
+      <div class="ask-row">
+        <textarea id="question" rows="2" maxlength="500" placeholder="What are the four padas of the Agama?" aria-describedby="hint"></textarea>
+        <button type="submit" id="ask-btn">Ask the book</button>
+      </div>
+      <p id="hint" class="hint">Answers are grounded in the 2006 translation. If the book doesn't cover it, it says so.</p>
+    </form>
+
+    <div class="chips" id="chips" aria-label="Try a question">
+      <button type="button" data-q="What are the four padas of the Agama?">The four padas</button>
+      <button type="button" data-q="What does the Kirana Agama say about the sakala and niskala forms of Shiva?">Sakala and niskala Shiva</button>
+      <button type="button" data-q="Who is eligible for the teachings of the Kirana Agama?">Who is eligible?</button>
+      <button type="button" data-q="What does the Kirana Agama say about mantras?">What are mantras?</button>
+      <button type="button" data-q="What does the Kirana Agama say about the temple and worship?">Temple and worship</button>
+    </div>
+
+    <section id="status" class="status" hidden>
+      <p class="reading"><span class="dot"></span><span class="dot"></span><span class="dot"></span> Reading the book…</p>
+    </section>
+
+    <section id="error" class="error" hidden></section>
+
+    <section id="result" class="result" hidden>
+      <p class="from-book">From the book</p>
+      <div id="answer" class="answer"></div>
+      <h2>Passages it used</h2>
+      <div id="passages" class="passages"></div>
+    </section>
+
+    <details class="how">
+      <summary>How it answers</summary>
+      <p>Your question is turned into a vector by the same embedding model the book was indexed with, the closest passages are pulled from the book's own text, and an answer is written from those passages alone — with the Part and PDF page number for each point. Nothing is invented from outside the book.</p>
+    </details>
+
+    <section class="reader">
+      <h2>Read the book</h2>
+      <p class="reader-note">The full translation, in four parts — read the free PDFs at the <a href="https://agamaacademy.com/digital-library-en.php">Agama Academy digital library</a>.</p>
+      <p class="reader-note">Part I: Vidyā Pāda (193 pages) &middot; Part II: Kriyā Pāda (196) &middot; Part III: Caryā Pāda (163) &middot; Part IV: Yoga Pāda (213). The four pādas together hold 64 chapters.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><em>Kirana Agama</em> — English translation by Dr. S. P. Sabharathnam, Himalayan Academy, 2006. The text was transcribed from scans, including handwritten pages; quoted passages keep its quirks.</p>
+    <p><a href="https://agamaacademy.com/digital-library-en.php">Read the book (free PDFs, Agama Academy)</a></p>
+  </footer>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
