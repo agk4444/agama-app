@@ -267,7 +267,7 @@ $messages = array(
     array('role' => 'system', 'content' =>
         "You answer questions about the book 'Kirana Agama' (Kiranāgama), one of the 28 root Śaiva Āgamas, in the English translation by Dr. S. P. Sabharathnam (Himalayan Academy, 2006). "
         . "Answer ONLY from the passages below. If the passages do not contain the answer, say so plainly instead of guessing. "
-        . "Give the Part and PDF page number for each point. Keep the answer short. "
+        . "Give the Part and PDF page number for each point. When a passage states numbers — chapter counts, totals, dates — include them in the answer. Keep the answer short. "
         . "The book's text was transcribed from scans, including handwritten pages, so quoted passages may carry small OCR quirks — quote them as given."),
     array('role' => 'user', 'content' => "Question: {$question}\n\nPassages:\n{$context}"),
 );
